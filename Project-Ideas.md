@@ -45,3 +45,13 @@ Right now, Manticore has its own implementation of the C standard library (`libc
 **Complexity:** medium
 
 **Required skills**: C
+
+## Formal verification
+
+### Formal verification with Serval
+
+[Serval](https://unsat.cs.washington.edu/projects/serval/) is a framework for automated verifiers of systems software such as operating systems. Let's apply Serval to the project to see how much of it can be verified for correctness and safety.
+
+**Complexity:** hard
+
+**Require skills:** C, Rust, Serval or equivalent tooling
